@@ -1,5 +1,5 @@
-This zome will create its own anchor to the DHT and it provided its own methods to link your new_anchors(i.e the anchor that you want to for your application).
-
+This Zome will create its own anchor to the DHT and it provided its own methods to link your new_anchors(i.e the anchor that you want to for your application).
+## Lib of Method's:
 ### anchor_type_create(anchor_type)
 * This method will be used of create you anchors which we call anchor_types. 
 * This should be called in the genesis.
@@ -12,7 +12,10 @@ This zome will create its own anchor to the DHT and it provided its own methods 
 * **Example** : {Anchor_Type:"HashTags",Anchor_Text:"#codeOfTheDay"};
 ### anchor_type_list()
 * This anchor will let you get the links to all the Anchor Type that you created.  
+### anchor_text_list(anchor_type)
+* This method will let you get the list of all the anchors that you have created to in a anchor type.
+* The anchor type can be passed in a string format.
+ * **Example** : anchor_text_list(HashTags)
+* See the test cases to understand it better
 ### anchor_update()
-* (to be done)
-### anchor_updatelink()
 * (to be done)
