@@ -20,13 +20,3 @@ This Zome will create its own anchor to the DHT and it provided its own methods 
 ### anchor_update()
 * (to be done)
 
------------------------------------------------------------------------------
-    App.DNA.Hash
-          └ Master Anchor Entry: { anchorType: "master_anchor", anchorText: App.DNA.Hash }
-                └ Anchor Type Entry: { anchorType: anchorType, anchorText: "anchor_type_base_entry" }
-                |       └ Anchor Entry: { anchorType: anchor_type, anchorText: anchor_text }
-                |       └ Anchor Entry: { anchorType: anchor_type, anchorText: anchor_text }
-                └ Anchor Type Entry: { anchorType: anchorType, anchorText: "anchor_type_base_entry" }
-                        └ Anchor Entry: { anchorType: anchor_type, anchorText: anchor_text }
-                        └ Anchor Entry: { anchorType: anchor_type, anchorText: anchor_text }
------------------------------------------------------------------------------
