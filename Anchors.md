@@ -13,7 +13,7 @@ This method is used to create or update the value of an anchor.
    __value:__
   `<object>` The new value.
 
-#### Optional Parameters[*](Optional_Parameters)
+#### Optional Parameters
   
 __entryType:__ `string` Since the value is stored as an entry on the chain, entryType specifies the Zome type of that value. This is the same entryType you would use on a call to the commit function. If unspecified, "anchorGeneric" will be used. 
 
