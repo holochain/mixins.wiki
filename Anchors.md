@@ -1,10 +1,16 @@
-This Zome will create its own anchor to the DHT and it provided its own methods to link your new_anchors(i.e the anchor that you want to for your application).
-## Lib of Method's:
-### anchor_type_create(anchor_type)
-* This method will be used of create you anchors which we call anchor_types. 
-* This should be called in the genesis.
-* To create this we will pass the variable anchor_type which is a string.
-* So if you want your anchor to be HashTags you can pass anchor_type as "HashTags".
+This Zome provides a set of functions that can roughly be thought of as something like global application variables. But unlike global application variables in non-distributed environments, with anchors, the developer must consider and write appropriate validation rules for each anchor since they are actually stored as entries on the chain.
+
+## Function Documentation:
+### set({ anchor: [anchor name], value: [new value] })
+* This method is used to create or update the value of a simple anchor. 
+* Returns: The hash of the new anchor.
+
+### get({ anchor: [anchor name] })
+* This method is used to retrieve the value of a simple anchor. 
+* Returns: The anchor value.
+
+
+
 ### anchor_create(new_anchor)
 * This method is used to hang things off the anchors that you just created using the anchor_type_create() in genesis.
 * Here to create a new anchor we would pass a JSON variable new_anchor.
