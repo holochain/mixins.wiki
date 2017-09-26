@@ -1,4 +1,4 @@
-This Zome provides a set of functions that can roughly be thought of as something like global application variables. But unlike global application variables in non-distributed environments, with anchors, the developer must consider and write appropriate validation rules for each anchor since they are actually stored as entries on the chain.
+This Zome provides a set of functions that can be thought of as something like global application variables. But unlike global application variables in non-distributed environments, with anchors, the developer must consider and write appropriate validation rules for each anchor since they are actually stored as entries on the chain.
 
 ## Function Reference:
 
