@@ -28,13 +28,12 @@ The hash of the anchor entry.
 set({ anchor: "systemDownForMaintenance", value: true });
 ```
 ``` javascript
-set(
-    {   
-        anchor: "systemMaintenanceInfo", 
-        entryType: "systemMaintenanceInfo", 
-        value: { 
-            reason: "upgrade", 
-            maintenanceMessage: "We will return after the upgrade is complete!"
-        } 
-    });
+set({
+    anchor: "systemMaintenanceInfo",
+    entryType: "systemMaintenanceInfo",
+    value: {
+        reason: "upgrade",
+        maintenanceMessage: "We will return after the upgrade is complete!"
+    }
+});
 ```
