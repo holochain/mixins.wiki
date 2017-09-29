@@ -37,3 +37,15 @@ set({
     }
 });
 ```
+
+### `get([parameters])`
+Coming soon...
+
+### `addToList([parameters])`
+Coming soon...
+
+### `getFromList([parameters])`
+Coming soon...
+
+### `removeFromList([parameters])`
+Coming soon...
