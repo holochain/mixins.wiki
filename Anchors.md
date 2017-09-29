@@ -15,7 +15,7 @@ This method is used to create or update the value of an anchor.
 
 #### Optional Parameters
   
-__entryType:__ `string` Default Value: `"_anchor_generic_"`. Since the value is stored as an entry on the chain, entryType specifies the Zome type of that value. This is the same entryType you would use on a call to the commit function.
+__entryType:__ `string` Default Value: `"_anchor_generic_"`. Since the value is stored as an entry on the chain, entryType specifies the Zome type of that value. This is the same entryType you would use on a call to the commit function. This is also the entryType that will get passed into your validate function.
 
 __preserveOldValueEntry:__ `bool` Default Value: `false`. Each value you store with anchors is actually stored as both it's own entry, and as a link with the anchor entry as base. Therefore, the anchor library will delete the value entry by default when you change the value. There may be circumstances when the value entry on the chain needs to be preserved. If that is the case, set this parameter to `true`.
 
